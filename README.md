@@ -140,12 +140,24 @@ Open code and a live demo for each.
 
 ## Client work
 
-| | |
-|---|---|
-| **ArmadaBoost** | Game-boosting marketplace, about 100k monthly users, 4.8 on Trustpilot from almost 5,000 reviews. Stripe, Apple Pay, Google Pay, PayPal. |
-| **Nox Market** | Marketplace for in-game items at Yavvi.ai. Laravel 12, Nuxt 4, Elasticsearch, Stripe Connect. |
-| **Telegram Mini App games** | About 50k users. Real-time games paid through TON Connect, Telegram Gifts and Crypto Pay. |
-| **UK vehicle rental** | Payments, deposits and bookings covered by 485 API tests. The release passed an external audit. |
+<table>
+  <tr>
+    <td><b>ArmadaBoost</b></td>
+    <td>Game-boosting marketplace, about 100k monthly users, 4.8 on Trustpilot from almost 5,000 reviews. Stripe, Apple Pay, Google Pay, PayPal.</td>
+  </tr>
+  <tr>
+    <td><b>Nox Market</b></td>
+    <td>Marketplace for in-game items at Yavvi.ai. Laravel 12, Nuxt 4, Elasticsearch, Stripe Connect.</td>
+  </tr>
+  <tr>
+    <td><b>Telegram Mini App games</b></td>
+    <td>About 50k users. Real-time games paid through TON Connect, Telegram Gifts and Crypto Pay.</td>
+  </tr>
+  <tr>
+    <td><b>UK vehicle rental</b></td>
+    <td>Payments, deposits and bookings covered by 485 API tests. The release passed an external audit.</td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://t.me/narcisbin"><img alt="Message me on Telegram" src="https://img.shields.io/badge/Message_me_on_Telegram-ff6a2b?style=for-the-badge&logo=telegram&logoColor=white"></a>
